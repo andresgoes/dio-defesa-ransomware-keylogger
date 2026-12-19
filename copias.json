@@ -1,0 +1,16 @@
+{
+  "referencia": {
+    "agenda.txt": "Reunião da equipe às 10h",
+    "estoque.txt": "Cadernos disponíveis: 18",
+    "entrega.txt": "Prazo de entrega: sexta-feira"
+  },
+  "copia_A": {
+    "agenda.txt": "Reunião da equipe às 10h",
+    "estoque.txt": "Cadernos disponíveis: 12"
+  },
+  "copia_B": {
+    "agenda.txt": "Reunião da equipe às 10h",
+    "estoque.txt": "Cadernos disponíveis: 18",
+    "entrega.txt": "Prazo de entrega: sexta-feira"
+  }
+}
